@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --fiora-bg: #F5F7FA;
+  --fiora-surface: #FFFFFF;
+  --fiora-surface-raised: #EBF0F6;
+  --fiora-ink: #0B1422;
+  --fiora-ink-muted: #4A5B73;
+  --fiora-border: rgba(11, 20, 34, 0.10);
+  --fiora-strata: #B86D0D;
+  --fiora-iris: #0A8C7D;
+}
+
+.dark {
+  --fiora-bg: #0A121F;
+  --fiora-surface: #0F1929;
+  --fiora-surface-raised: #142238;
+  --fiora-ink: #EEF3F8;
+  --fiora-ink-muted: #93A7C1;
+  --fiora-border: rgba(238, 243, 248, 0.10);
+  --fiora-strata: #E59A38;
+  --fiora-iris: #0DD3BC;
+}
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-obs-bg: #0A121F;
+  --color-obs-surface: #0F1929;
+  --color-obs-raised: #142238;
+  --color-obs-ink: #EEF3F8;
+  --color-obs-muted: #93A7C1;
+  --color-strata: #E59A38;
+  --color-iris: #0DD3BC;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--fiora-bg);
+  color: var(--fiora-ink);
+}
+
+.bg-observatory-grid {
+  background-size: 64px 64px;
+  background-image:
+    linear-gradient(to right, rgba(238, 243, 248, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(238, 243, 248, 0.025) 1px, transparent 1px);
+}
+
+@keyframes strata-agent-rise {
+  0% {
+    transform: translateY(105px);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.9;
+  }
+  82% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-105px);
+    opacity: 0;
+  }
+}
+
+@keyframes iris-flow-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+@keyframes fiora-packet-move {
+  0% {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}
+
+@keyframes fiora-dash-flow {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+
+@keyframes fiora-stream-x {
+  0% {
+    transform: translateX(-16px);
+    opacity: 0;
+  }
+  18% {
+    opacity: 1;
+  }
+  82% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(120px);
+    opacity: 0;
+  }
+}
+
+@keyframes fiora-pulse-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+@keyframes fiora-float-soft {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes fiora-bar-breathe {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  background: #EEF3F8;
+  color: #0A121F;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 0 0 0.5rem 0;
+}
+.skip-link:focus {
+  left: 0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A121F;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(238, 243, 248, 0.16);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(238, 243, 248, 0.28);
+}

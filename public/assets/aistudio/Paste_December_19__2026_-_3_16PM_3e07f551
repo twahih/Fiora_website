@@ -1,0 +1,1132 @@
+# FIORA — Transform the Website into a Continuous 3D Spatial Universe
+
+## 1. MISSION
+
+Transform the existing FIORA website from a conventional website with an interactive network visualisation into a fully immersive, continuous, three-dimensional navigable information universe.
+
+This is a fundamental evolution of the website's interaction model.
+
+The existing homepage already contains an interactive visual representation of interconnected dots, nodes, edges and vertices. This visual language provides the starting point for the new experience.
+
+However, the network must no longer function as a decorative background or a small interactive component within a conventional webpage.
+
+**The 3D network itself must become the website.**
+
+Visitors should navigate the entire FIORA experience by moving through a persistent, interconnected, three-dimensional spatial environment.
+
+The environment must have genuine depth, spatial relationships, perspective, scale, hierarchy, camera movement and navigable destinations.
+
+A visitor should be able to travel from one node to another, explore clusters, discover relationships, enter deeper information spaces and move between FIORA's different domains without leaving the continuous 3D environment.
+
+The experience should communicate a central concept:
+
+**From chaos to order. From disconnected information to connected systems. From complexity to understanding.**
+
+This should be expressed through both the visual experience and the underlying navigation architecture.
+
+Do not interpret this request as simply adding Three.js effects to the existing website.
+
+Do not create a conventional website with a 3D landing page.
+
+Do not create a 3D menu that merely redirects visitors to separate conventional pages.
+
+Build a spatial website in which the information architecture, navigation and visual environment are one integrated experience.
+
+---
+
+# 2. UNDERSTAND FIORA BEFORE IMPLEMENTING
+
+FIORA is an analytics company.
+
+Its positioning is:
+
+**FIORA — Analytics, reimagined.**
+
+*Understanding complex systems beyond the numbers.*
+
+FIORA advances analytics beyond conventional reporting, dashboards and isolated indicators. Its approach focuses on understanding the systems behind information: entities, relationships, dependencies, behaviour, state changes and possible outcomes.
+
+FIORA currently has two principal products:
+
+### FIORA Strata
+Institutional and financial analytics.
+
+Strata explores financial institutions as connected, dynamic systems, including customers, accounts, products, assets, liabilities, balance sheets, liquidity, credit, risk and institutional behaviour.
+
+### FIORA Iris
+Physical and operational analytics.
+
+Iris transforms visual observations into structured operational information through computer vision, object detection, tracking, spatial zones, occupancy, movement, events and operational analysis.
+
+The company also has an underlying analytical approach expressed through five dimensions:
+
+1. Observe
+2. Represent
+3. Understand
+4. Explore
+5. Decide
+
+These concepts must influence the structure of the 3D universe.
+
+The purpose is not to turn every concept into a separate webpage or an unnecessarily large collection of nodes.
+
+The purpose is to represent FIORA as an interconnected information space in which the visitor can explore the company, its products, ideas, applications and relationships.
+
+Do not invent customers, deployments, research achievements, operational metrics, predictive accuracy or product functionality.
+
+Distinguish actual capabilities from conceptual illustrations and developing capabilities.
+
+---
+
+# 3. THE CORE EXPERIENCE: A CONTINUOUS 3D UNIVERSE
+
+## 3.1 The website must exist inside one persistent spatial environment
+
+The entire experience should be built around a continuous 3D world.
+
+The environment must persist while visitors navigate between different destinations.
+
+For example:
+
+FIORA → Strata → Institutional Systems → Liquidity
+
+When the visitor enters Strata, the camera travels through the environment towards the Strata region.
+
+When the visitor explores Institutional Systems, the camera moves deeper into the corresponding spatial cluster.
+
+When the visitor selects Liquidity, the camera approaches the Liquidity node and reveals its contextual information.
+
+The environment should not disappear and reload a different webpage at every step.
+
+The same underlying spatial world must remain present throughout navigation.
+
+The camera position, selected node, navigation history and relevant spatial state should be preserved appropriately when moving between related destinations.
+
+Content can change, expand or appear as the visitor navigates, but the underlying world should remain continuous.
+
+## 3.2 The opening experience
+
+When someone visits FIORA, they should enter an expansive, dark, three-dimensional environment.
+
+Avoid presenting a conventional full-width hero section as the primary experience.
+
+The initial view should contain:
+
+- A vast spatial field.
+- Thousands of potential visual points or a carefully optimised subset of them.
+- Connected nodes and edges.
+- Multiple clusters at different depths.
+- Subtle particle movement.
+- Different spatial scales.
+- Meaningful variation in node sizes and importance.
+- A sense of distance and perspective.
+- An identifiable central FIORA origin.
+
+The scene should feel expansive, computational and intelligent.
+
+It should not look like a flat SVG network, a conventional graph visualisation or a generic particle animation.
+
+Use real three-dimensional positioning and camera perspective.
+
+The initial experience should provide enough visual information to suggest complexity without overwhelming visitors.
+
+A restrained introductory statement may appear:
+
+"Complexity is everywhere. Understanding begins with seeing the connections."
+
+The visitor should immediately understand that they can explore the environment.
+
+The interface should make the first interaction discoverable without a lengthy tutorial.
+
+## 3.3 From apparent chaos to organised structure
+
+The environment should communicate a progression from complexity to understanding.
+
+This is a visual and spatial principle, not a requirement to force visitors through a fixed linear animation.
+
+The world should contain regions with different degrees of organisation.
+
+**State 1 — Complexity**
+
+Scattered observations, isolated points, partially connected nodes and diffuse structures.
+
+**State 2 — Relationships**
+
+Connections emerge, nodes begin forming clusters and related information becomes visible.
+
+**State 3 — Structure**
+
+The environment reveals recognisable systems, dimensions and connected information domains.
+
+**State 4 — Understanding**
+
+Visitors can explore the resulting structures, investigate individual elements and understand how different parts relate.
+
+The visitor should be able to discover this progression naturally.
+
+Do not make the entire experience a predetermined cinematic sequence that visitors must watch before navigating.
+
+The spatial organisation should express the concept continuously.
+
+---
+
+# 4. THE SPATIAL INFORMATION ARCHITECTURE
+
+Design a genuine 3D information architecture for FIORA.
+
+The architecture must be data-driven, extensible and based on actual company and product content.
+
+The following structure is the starting point.
+
+## 4.1 Central origin: FIORA
+
+FIORA is the central point of the universe.
+
+It represents the parent company and the overarching philosophy of analytics reimagined.
+
+The central origin should connect to the major information domains.
+
+It should be recognisable without looking like a conventional website logo placed in the middle of a graph.
+
+## 4.2 Primary spatial regions
+
+Create the following major regions:
+
+### A. Approach
+
+Represents how FIORA thinks about analytics and complex systems.
+
+Its internal nodes include:
+
+- Observe
+- Represent
+- Understand
+- Explore
+- Decide
+- Systems thinking
+- Connected information
+- Relationships and dependencies
+- Behaviour and dynamics
+- Simulation and scenarios
+
+These should be presented as an interconnected conceptual environment.
+
+Selecting each dimension should reveal its meaning and relevant examples.
+
+### B. Strata
+
+Represents institutional and financial analytics.
+
+Its internal spatial structure may include:
+
+- Customers
+- Accounts
+- Products
+- Assets
+- Liabilities
+- Balance sheets
+- Liquidity
+- Credit
+- Risk
+- Institutional behaviour
+- Financial relationships
+- Scenario exploration
+
+The visualisation should communicate that these elements belong to one interconnected institutional system.
+
+### C. Iris
+
+Represents physical and operational analytics.
+
+Its internal spatial structure may include:
+
+- Physical environments
+- Cameras and visual observations
+- Objects
+- Detection
+- Tracking
+- Spatial zones
+- Occupancy
+- Movement
+- Events
+- Capacity
+- Operational patterns
+
+The spatial environment should reflect physical space, movement and observation.
+
+### D. Insights
+
+Represents FIORA's ideas, perspectives and research-related content.
+
+Include only real existing content.
+
+Do not populate this region with fabricated articles, research publications or milestones.
+
+If content is not available, provide a meaningful introductory space rather than fake entries.
+
+### E. About
+
+Represents the company, its purpose, identity and direction.
+
+### F. Contact
+
+Represents opportunities to engage with FIORA.
+
+The visitor should be able to reach the contact experience from the spatial universe without being forced into a conventional disconnected webpage.
+
+## 4.3 Relationships between regions
+
+The architecture must not be limited to a tree structure.
+
+A tree provides hierarchy, but FIORA's philosophy is about interconnected systems.
+
+Therefore, the universe must support:
+
+- Parent-child relationships.
+- Cross-domain relationships.
+- Related concepts.
+- Multiple navigation paths.
+- Connections between products and the analytical approach.
+- Relationships between product capabilities and organisational applications.
+
+For example:
+
+FIORA → Strata → Service Capacity
+
+Service Capacity may have a meaningful conceptual relationship with Iris → Spatial Zones → Occupancy.
+
+A visitor exploring Strata should be able to discover the related Iris concept without returning to the central origin.
+
+These cross-domain connections must be explicitly modelled.
+
+Only create relationships that are conceptually justified. Do not connect every node to every other node simply to make the graph look dense.
+
+---
+
+# 5. THE NAVIGATION ENGINE
+
+This is the most important implementation requirement.
+
+Build an actual spatial navigation system.
+
+## 5.1 Camera controls
+
+The visitor must be able to navigate the world using familiar interaction patterns.
+
+Desktop:
+
+- Left mouse drag: orbit or rotate around the spatial focus.
+- Scroll wheel: zoom in and out.
+- Right mouse drag or an equivalent interaction: pan through the environment.
+- Single click: select a node.
+- Double click or explicit activation: travel into the node.
+- Keyboard controls: provide accessible alternatives for spatial navigation.
+
+Mobile and touch:
+
+- One-finger drag: rotate or move through the space.
+- Pinch: zoom.
+- Tap: select.
+- Double tap or an explicit activation control: enter a destination.
+
+Do not allow browser scrolling to interfere unpredictably with the spatial controls.
+
+Provide clear interaction instructions that can be discovered and dismissed.
+
+Allow visitors to switch between free exploration and guided navigation.
+
+## 5.2 Node selection
+
+When a visitor selects a node:
+
+1. The node becomes visually prominent.
+2. Its connected edges become more visible.
+3. Related nodes receive visual emphasis.
+4. Unrelated nodes become less prominent without disappearing unnecessarily.
+5. A contextual label appears.
+6. A short description explains what the node represents.
+7. The visitor can choose to enter the node or continue exploring.
+
+Hover effects should be subtle and useful.
+
+Node selection must provide clear visual feedback.
+
+The interface must not depend exclusively on tiny labels or colour differences.
+
+## 5.3 Spatial travel
+
+Activating a node must initiate an actual camera transition through 3D space.
+
+The camera should:
+
+- Move towards the destination.
+- Maintain spatial continuity.
+- Adjust orientation naturally.
+- Preserve a meaningful sense of scale.
+- Reveal the destination's child nodes as the visitor approaches.
+- Avoid abrupt scene replacement.
+- Avoid disorienting rotations or excessive acceleration.
+
+The transition should feel like travelling through an environment.
+
+Use carefully designed easing, acceleration and deceleration.
+
+Avoid making every transition identical. Different navigation distances may require different transition durations.
+
+The camera should always remain under the visitor's control.
+
+Provide an option to interrupt or cancel a transition.
+
+## 5.4 Navigation history and breadcrumbs
+
+Implement persistent spatial navigation context.
+
+For example:
+
+FIORA → Strata → Institutional Systems → Liquidity
+
+Each breadcrumb element should be interactive.
+
+Selecting an earlier element should return the camera to the corresponding spatial destination.
+
+Include:
+
+- Return to FIORA origin.
+- Previous destination.
+- Navigation history where appropriate.
+- Current destination identification.
+- Reset camera position.
+- A way to recover if the visitor becomes disoriented.
+
+## 5.5 Minimap and topology overview
+
+Provide a compact spatial overview.
+
+It should communicate:
+
+- The visitor's current location.
+- Major spatial regions.
+- Nearby destinations.
+- The relationship between the current region and the wider universe.
+
+It should be useful without competing visually with the primary 3D environment.
+
+Visitors should be able to use it to jump to another major region.
+
+The minimap must reflect actual spatial positions and relationships, not be an unrelated decorative diagram.
+
+---
+
+# 6. CONTENT MUST EXIST INSIDE THE SPATIAL EXPERIENCE
+
+The 3D universe is the primary interface, but it must not become an obstacle to reading and understanding information.
+
+Visitors need access to real content.
+
+Design contextual information surfaces that appear within the spatial experience.
+
+These could be floating information panels, spatial cards or integrated content surfaces.
+
+They should appear when a visitor selects a node or enters a destination.
+
+For example, selecting Strata → Liquidity should reveal:
+
+- What liquidity represents.
+- Why it matters to financial institutions.
+- Its relationships with other institutional dimensions.
+- How Strata approaches the subject.
+- Relevant available product functionality.
+- A relevant demonstration or next step.
+
+The information should be concise, well organised and visually legible.
+
+The visitor should be able to close the information surface and continue exploring without losing their position.
+
+Do not put all information directly into the 3D world as floating text.
+
+Use the 3D environment for spatial relationships and discovery.
+
+Use contextual surfaces for detailed explanations, media and actions.
+
+## 6.1 Business and technology perspectives
+
+Both Strata and Iris must support two complementary perspectives.
+
+**Business perspective**
+
+Explain:
+
+- The organisational problem.
+- Why it matters.
+- Relevant use cases.
+- Questions the product can help investigate.
+- Potential organisational value.
+- How to explore an application.
+
+**Technology perspective**
+
+Explain:
+
+- Data inputs.
+- Models and analytical methods.
+- System capabilities.
+- Processing and representation.
+- Technical architecture where appropriate.
+- Integration considerations.
+
+Visitors should be able to switch perspectives within the same spatial destination.
+
+Do not create disconnected websites or duplicate the entire content structure.
+
+## 6.2 Existing product demonstrations
+
+Inspect and reuse the existing Strata and Iris demonstrations.
+
+Preserve genuine functionality.
+
+Where a product demonstration already exists, integrate it into the relevant spatial destination.
+
+Do not replace functioning demonstrations with decorative 3D mockups.
+
+Where an interaction is conceptual rather than implemented product functionality, label it honestly.
+
+---
+
+# 7. VISUAL DESIGN AND SPATIAL LANGUAGE
+
+The 3D environment must feel sophisticated, immersive and distinctive.
+
+It should communicate computational intelligence rather than generic futuristic technology.
+
+## 7.1 Visual identity
+
+Retain FIORA's established brand direction:
+
+- Deep navy.
+- Near-black backgrounds.
+- Restrained teal accents.
+- Restrained amber accents.
+- Sophisticated typography.
+- Fine lines and precise geometry.
+- High visual clarity.
+
+Use the existing logo, branding assets and product identity.
+
+Do not introduce an unrelated visual identity.
+
+## 7.2 Spatial depth
+
+The environment must use actual 3D spatial positioning.
+
+Implement meaningful differences in:
+
+- Distance.
+- Scale.
+- Perspective.
+- Depth.
+- Density.
+- Node importance.
+- Cluster organisation.
+- Connection visibility.
+
+Use subtle depth-of-field and lighting effects where appropriate.
+
+Avoid excessive blur that makes labels or important information unreadable.
+
+## 7.3 Node visual hierarchy
+
+Not all nodes should look identical.
+
+Develop a coherent visual system for:
+
+- Central identity nodes.
+- Major destination nodes.
+- Product nodes.
+- Concept nodes.
+- Detailed content nodes.
+- Relationship edges.
+- Selected and active nodes.
+- Available and developing content.
+
+Visual hierarchy should help visitors understand the information architecture intuitively.
+
+Use node size, geometry, position, light intensity and surrounding structure to communicate importance.
+
+Do not rely on colour alone.
+
+## 7.4 Distinct spatial characteristics
+
+The major regions should have related but distinguishable visual characteristics.
+
+FIORA:
+Balanced, interconnected, expansive topology.
+
+Approach:
+Organised conceptual geometry and connected dimensions.
+
+Strata:
+Structured institutional networks, layered financial relationships and connected entities.
+
+Iris:
+Physical space, spatial boundaries, movement and observation.
+
+Insights:
+Exploratory knowledge structures.
+
+These are visual design directions, not permission to create fake product data or capabilities.
+
+## 7.5 Motion
+
+Motion must have a purpose.
+
+Use it to communicate:
+
+- Spatial relationships.
+- Node activation.
+- Connection discovery.
+- Camera travel.
+- Expansion and contraction.
+- Information hierarchy.
+
+Avoid continuously moving everything.
+
+The environment should feel alive but remain calm enough to explore.
+
+Respect reduced-motion preferences.
+
+---
+
+# 8. THE EXPERIENCE MUST NOT FEEL LIKE A GAME
+
+This is an important distinction.
+
+The website should be immersive and exploratory, but it is still a serious analytics company's corporate and product experience.
+
+Avoid:
+
+- Game-style scoring.
+- Unnecessary missions.
+- Achievement systems.
+- Cartoon-like objects.
+- Excessive sci-fi visual effects.
+- Unnecessary sound effects.
+- Complex controls that require gaming experience.
+- Randomly generated navigation without meaningful structure.
+
+The visitor should feel like they are exploring a sophisticated information environment.
+
+The interface should be intuitive to an executive, analyst, researcher or technical professional.
+
+A first-time visitor should understand how to reach Strata, Iris, Approach and Contact without having to learn a complicated control system.
+
+---
+
+# 9. OPTIONAL GUIDED EXPLORATION
+
+Alongside free navigation, provide a guided discovery mechanism.
+
+The visitor should be able to choose a destination from a lightweight navigation interface.
+
+For example:
+
+- Explore FIORA.
+- Discover the analytical approach.
+- Explore Strata.
+- Explore Iris.
+- Explore Insights.
+- Contact FIORA.
+
+Selecting one should initiate a spatial journey through the same continuous world.
+
+This is not a separate conventional menu system replacing the 3D universe.
+
+It is an alternative way of navigating the same underlying spatial graph.
+
+A visitor who prefers direct navigation should not have to manually search through hundreds of nodes.
+
+## Search
+
+Provide a search mechanism that can locate:
+
+- Major destinations.
+- Product concepts.
+- Relevant subjects.
+- Content nodes.
+
+Selecting a search result should guide the camera to the corresponding node.
+
+Search must use the same underlying spatial navigation system.
+
+---
+
+# 10. TECHNICAL IMPLEMENTATION
+
+Do not make architectural assumptions before inspecting the existing project.
+
+The current frontend stack must remain intact.
+
+Inspect the existing application and identify the most appropriate way to introduce the 3D environment without unnecessarily replacing working infrastructure.
+
+Potential technologies to evaluate include:
+
+- Three.js.
+- React Three Fiber.
+- Drei.
+- Appropriate graph-layout and spatial indexing techniques.
+- Existing React routing and state management.
+
+Do not add all these libraries automatically. Evaluate what is necessary and compatible with the current architecture.
+
+## 10.1 Separate the spatial world from the content model
+
+The implementation should distinguish between:
+
+1. The spatial rendering engine.
+2. The navigation and camera controller.
+3. The graph and relationship model.
+4. The content model.
+5. The contextual information interface.
+6. The existing product functionality.
+
+The 3D engine should render and navigate the spatial representation.
+
+The content model should determine what each node represents and which content it opens.
+
+The navigation controller should handle camera movement, selected destinations, history and transitions.
+
+The contextual interface should present the actual information.
+
+Do not tightly couple all content to individual 3D components.
+
+## 10.2 Data-driven node architecture
+
+Create an extensible representation of the spatial graph.
+
+A conceptual model could look like:
+
+```ts
+interface SpatialNode {
+  id: string;
+  label: string;
+
+  type:
+    | "company"
+    | "dimension"
+    | "product"
+    | "concept"
+    | "content";
+
+  position: [number, number, number];
+
+  parentId?: string;
+
+  connections: string[];
+
+  destination?: string;
+
+  description?: string;
+
+  availability:
+    | "live"
+    | "developing"
+    | "conceptual";
+
+  metadata?: Record<string, unknown>;
+}
+
+interface SpatialEdge {
+  id: string;
+  source: string;
+  target: string;
+
+  relationshipType: string;
+
+  strength?: number;
+
+  description?: string;
+}
+```
+
+This is a conceptual starting point. Adapt it to the actual application architecture.
+
+The spatial graph should support future expansion without requiring a complete redesign.
+
+## 10.3 Spatial positioning
+
+Do not position every node randomly.
+
+Develop a deterministic spatial layout strategy that accounts for:
+
+- Parent-child hierarchy.
+- Semantic relationships.
+- Cluster separation.
+- Navigation distance.
+- Visual density.
+- Importance.
+- Cross-domain connections.
+
+The major regions should occupy identifiable spatial areas.
+
+Related concepts should be close enough to discover naturally.
+
+Unrelated domains should not overlap excessively.
+
+The layout should be reproducible and stable across visits.
+
+## 10.4 Performance
+
+The 3D universe must remain responsive.
+
+Investigate:
+
+- Instanced rendering for large node populations.
+- Efficient edge rendering.
+- Level of detail.
+- Frustum culling.
+- Spatial indexing.
+- Lazy loading of detailed regions.
+- Animation throttling when the environment is not active.
+- Efficient event handling.
+- Texture and asset optimisation.
+- WebGL resource management.
+
+Do not load every detailed node, model, texture and content asset immediately.
+
+Use progressively revealed detail as visitors approach different regions.
+
+The environment should remain usable on ordinary desktop hardware and supported mobile devices.
+
+Implement graceful fallbacks when WebGL or advanced rendering features are unavailable.
+
+## 10.5 Accessibility
+
+The 3D experience must not be the only way to access essential information.
+
+Provide:
+
+- Keyboard navigation.
+- Screen-reader-accessible destination information.
+- Semantic labels.
+- Accessible contextual panels.
+- Reduced-motion behaviour.
+- Sufficient contrast.
+- Touch-friendly controls.
+- A structured non-3D navigation alternative.
+
+The alternative must expose the same essential content and destinations.
+
+It should not be a completely separate, neglected version of the website.
+
+---
+
+# 11. PERSISTENCE AND CONTINUITY
+
+The spatial world should behave as one continuous application.
+
+Maintain appropriate state across navigation:
+
+- Current camera position.
+- Current spatial region.
+- Selected node.
+- Navigation history.
+- Expanded clusters.
+- Active contextual panel.
+- Search state.
+
+Direct links should also work.
+
+For example, a visitor should be able to open a link directly to a Strata destination.
+
+The application should initialise the same universe and guide the camera to the relevant spatial location.
+
+The visitor must not be forced to begin at the central origin every time.
+
+Use appropriate URL state or routing so that important destinations can be shared.
+
+Browser back and forward navigation should behave predictably.
+
+---
+
+# 12. RESPONSIVE EXPERIENCE
+
+Do not treat mobile as a scaled-down desktop version.
+
+The experience must adapt to available hardware, viewport size and interaction methods.
+
+Desktop:
+- Full 3D exploration.
+- Complete spatial controls.
+- Minimap and contextual panels.
+- Rich depth and camera movement.
+
+Tablet:
+- Simplified controls.
+- Adaptive contextual panels.
+- Reduced visual density where necessary.
+
+Mobile:
+- Touch-first navigation.
+- Simplified spatial topology.
+- Fewer simultaneously visible nodes.
+- Clear destination selection.
+- Adapted contextual information surfaces.
+- Performance-aware rendering.
+
+Maintain the same underlying information architecture across all devices.
+
+Do not remove the core spatial experience from mobile without first implementing and evaluating a suitable alternative.
+
+All experiences must work at normal 100% browser zoom.
+
+---
+
+# 13. DEVELOPMENT PHASES
+
+Implement this project in controlled stages.
+
+Do not attempt to build the entire universe and all product content in one unverified implementation pass.
+
+## Phase 0 — Existing application audit
+
+Before changing code:
+
+- Inspect the existing project architecture.
+- Inspect the current homepage and its interactive network.
+- Identify existing visualisation components.
+- Inspect all existing routes and content.
+- Inspect Strata and Iris implementations.
+- Identify reusable assets.
+- Evaluate rendering and performance constraints.
+- Run existing tests and build checks.
+
+Document the proposed implementation architecture and identify any important risks.
+
+Do not delete or replace existing functionality during this stage.
+
+## Phase 1 — Spatial engine prototype
+
+Build the foundational continuous 3D environment.
+
+Implement:
+
+- Full-screen spatial canvas.
+- True 3D positioning.
+- Camera controls.
+- Node and edge rendering.
+- Node selection.
+- Node focus.
+- Spatial travel.
+- Basic cluster navigation.
+- Depth and perspective.
+- Reset and return navigation.
+
+Use a small, meaningful FIORA graph initially.
+
+The purpose is to prove the spatial navigation architecture before integrating all content.
+
+Acceptance criteria:
+
+A visitor can enter the 3D environment, select a node, travel towards it, discover its connected nodes and return to the previous location without the scene being replaced.
+
+## Phase 2 — FIORA information architecture
+
+Introduce the complete FIORA topology.
+
+Implement:
+
+- FIORA origin.
+- Approach.
+- Strata.
+- Iris.
+- Insights.
+- About.
+- Contact.
+- Major concepts.
+- Cross-domain relationships.
+- Spatial hierarchy.
+- Stable node positioning.
+
+Acceptance criteria:
+
+All major company destinations exist in the same connected world and can be reached through spatial navigation.
+
+## Phase 3 — Content integration
+
+Integrate actual existing company and product content.
+
+Implement:
+
+- Contextual information surfaces.
+- Product descriptions.
+- Business and technology perspectives.
+- Existing demonstrations.
+- Relevant media.
+- Contact interactions.
+- Available and developing capability distinctions.
+
+Acceptance criteria:
+
+A visitor can explore the actual FIORA products and company information without navigating to separate conventional websites.
+
+## Phase 4 — Advanced navigation
+
+Implement:
+
+- Spatial breadcrumbs.
+- Navigation history.
+- Minimap.
+- Destination search.
+- Guided exploration.
+- Direct destination URLs.
+- Browser history integration.
+- Cross-domain discovery.
+
+Acceptance criteria:
+
+Visitors can navigate freely or directly, understand where they are, and recover their position at any time.
+
+## Phase 5 — Visual refinement and optimisation
+
+Refine:
+
+- Camera choreography.
+- Spatial composition.
+- Node visual hierarchy.
+- Depth and lighting.
+- Transitions.
+- Responsive behaviour.
+- Accessibility.
+- Performance.
+- Loading states.
+- Error handling.
+
+Acceptance criteria:
+
+The environment feels polished, immersive, stable and intuitive on supported desktop, tablet and mobile devices.
+
+---
+
+# 14. STRICT IMPLEMENTATION RULES
+
+These constraints are mandatory.
+
+1. Inspect the existing application before implementation.
+2. Preserve the current technology stack.
+3. Preserve useful existing architecture and product functionality.
+4. Do not perform an unnecessary full rewrite.
+5. Do not turn the 3D universe into a decorative background.
+6. Do not implement separate 3D scenes that replace one another as ordinary pages.
+7. Do not create conventional product pages as the primary navigation destination.
+8. Do not implement only a 3D navigation menu on top of the old website.
+9. Do not use a flat network diagram as a substitute for actual 3D navigation.
+10. Do not randomly position nodes without a meaningful information architecture.
+11. Do not fabricate data, customers, capabilities or product demonstrations.
+12. Do not remove useful existing content.
+13. Do not introduce unnecessary backend infrastructure.
+14. Do not sacrifice accessibility or performance for visual spectacle.
+15. Do not leave placeholder interactions that appear functional but do nothing.
+16. Do not claim that functionality has been verified unless it has actually been tested.
+
+The spatial environment must be the primary experience throughout the website.
+
+A secondary conventional navigation interface may exist for accessibility and convenience, but it must navigate the same spatial world.
+
+---
+
+# 15. TESTING AND VERIFICATION
+
+Test the actual rendered application.
+
+Do not rely exclusively on TypeScript compilation or a successful production build.
+
+Verify:
+
+### Spatial functionality
+- The environment renders correctly.
+- Nodes exist at genuine 3D positions.
+- Edges connect the intended nodes.
+- Depth and perspective are visible.
+- Camera controls work.
+- Node selection works.
+- Camera travel works.
+- Transitions preserve spatial continuity.
+- Related nodes can be explored.
+- Cross-domain navigation works.
+- Breadcrumbs work.
+- Return-to-origin works.
+
+### Content functionality
+- Strata content opens correctly.
+- Iris content opens correctly.
+- Approach content opens correctly.
+- Contextual panels work.
+- Business and technology perspectives work.
+- Existing demonstrations remain functional.
+- Contact destinations work.
+- Direct destination links work.
+
+### User experience
+- First-time visitors can discover how to navigate.
+- Visitors do not become disoriented.
+- Text remains readable.
+- Information surfaces do not obstruct essential controls.
+- Navigation remains intuitive.
+- The experience does not feel like a game.
+
+### Performance and responsiveness
+- Desktop rendering is smooth.
+- Mobile controls work.
+- Reduced-motion behaviour works.
+- Large spatial regions load progressively.
+- WebGL resources are cleaned up correctly.
+- No major console errors occur.
+- Normal 100% browser zoom is supported.
+
+Use the project's existing test infrastructure and browser automation where available.
+
+If a test cannot be performed, state that explicitly.
+
+---
+
+# 16. FINAL DELIVERABLES
+
+At completion, provide:
+
+1. A summary of the original architecture and what was retained.
+2. The new spatial architecture.
+3. The 3D rendering and navigation implementation.
+4. The FIORA spatial information map.
+5. The node and relationship data model.
+6. The content integration approach.
+7. Desktop, tablet and mobile behaviour.
+8. Accessibility and performance measures.
+9. Tests executed and their results.
+10. Remaining limitations and recommended next steps.
+
+Include screenshots or a recorded demonstration of the actual running implementation where possible.
+
+Clearly distinguish completed features from proposed or incomplete features.
+
+---
+
+# FINAL CREATIVE AND ENGINEERING DIRECTION
+
+Do not approach this as a website redesign.
+
+Approach it as the creation of a new spatial interface for an analytics company.
+
+The visitor should feel as though they are entering a vast interconnected computational environment.
+
+The environment should initially communicate complexity and scale.
+
+As visitors explore, they should discover structure, relationships and meaningful destinations.
+
+They should be able to travel through the FIORA universe, enter Strata, explore Iris, investigate the analytical approach, discover related concepts and reach actual company information without leaving the continuous spatial experience.
+
+The world must be visually beautiful, but beauty alone is insufficient.
+
+It must have a meaningful information architecture, genuine navigability, coherent content and excellent usability.
+
+**The nodes are destinations. The connections are relationships. The clusters are systems. The camera is the navigation. The entire universe is the website.**
+
+Build FIORA's website around that principle.

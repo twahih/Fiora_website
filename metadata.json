@@ -1,0 +1,6 @@
+{
+  "name": "FIORA — Analytics, Reimagined",
+  "description": "FIORA is an analytics company developing new ways to represent, understand and explore complex real-world systems beyond conventional reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
